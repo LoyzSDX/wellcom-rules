@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07152f">
+<title>WELLCOM — Правила чата</title>
+<style>
+:root{--bg:#061126;--panel:#0b1c3a;--panel2:#10264b;--line:rgba(125,174,255,.16);--blue:#398bff;--cyan:#62d5ff;--text:#edf5ff;--muted:#9bb0d0;--shadow:0 20px 60px rgba(0,0,0,.28)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#123b78 0,transparent 38%),radial-gradient(ellipse at 0% 40%,#0b2851 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{padding:22px 0;border-bottom:1px solid var(--line);background:rgba(5,16,36,.65);backdrop-filter:blur(16px);position:sticky;top:0;z-index:10}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.13em}.logo{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#62d5ff,#2875ff);color:#06152f;font-weight:950;box-shadow:0 8px 26px #2875ff55}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.2em;font-weight:650}.status{font-size:12px;color:#a8d7ff;border:1px solid #398bff55;background:#1a4c8733;padding:7px 12px;border-radius:99px}
+.hero{padding:66px 0 34px;text-align:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#8dcfff;font-size:11px;letter-spacing:.2em;font-weight:800;text-transform:uppercase}.eyebrow:before{content:"";width:22px;height:1px;background:var(--cyan)}h1{font-size:clamp(38px,7vw,68px);line-height:1.04;letter-spacing:-.055em;margin:17px 0 14px}.grad{background:linear-gradient(90deg,#fff,#8bcaff 58%,#4c9aff);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:650px;margin:0 auto;color:var(--muted);font-size:16px}
+.notice{max-width:760px;margin:28px auto 0;padding:16px 18px;text-align:left;background:linear-gradient(110deg,#123b70aa,#10264b99);border:1px solid #4d9dff44;border-radius:16px;color:#cfe4ff}.notice strong{color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:32px auto 0;max-width:700px}.stat{padding:15px;background:#0b1c3acc;border:1px solid var(--line);border-radius:16px}.stat b{display:block;font-size:23px;color:#8acbff}.stat span{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.tools{display:flex;gap:12px;align-items:center;margin:26px 0 18px}.search{position:relative;flex:1}.search input{width:100%;height:50px;border:1px solid #477fbd55;border-radius:14px;background:#0b1c3a;color:var(--text);padding:0 16px 0 46px;outline:none;font:inherit}.search input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #398bff22}.search span{position:absolute;left:16px;top:10px;font-size:20px;color:#8cbfff}.count{color:var(--muted);font-size:12px;white-space:nowrap}
+.layout{display:grid;grid-template-columns:245px 1fr;gap:20px;align-items:start;padding-bottom:70px}.side{position:sticky;top:92px;padding:12px;background:#0a1a36cc;border:1px solid var(--line);border-radius:18px}.side-title{font-size:10px;color:#7897c0;letter-spacing:.18em;padding:8px 10px 12px;font-weight:800}.nav{display:flex;align-items:center;gap:11px;width:100%;padding:11px 12px;border:0;background:transparent;color:#a9bdd9;border-radius:12px;text-align:left;font:inherit;cursor:pointer;transition:.2s}.nav:hover,.nav.active{background:linear-gradient(100deg,#1b4e8c99,#15335c88);color:white}.num{width:27px;height:27px;display:grid;place-items:center;border-radius:9px;background:#17345c;color:#8bcaff;font-size:11px;font-weight:800}.nav.active .num{background:#398bff;color:white}.nav-label{font-size:13px;font-weight:650}
+.content{min-width:0}.section{scroll-margin-top:100px;margin-bottom:16px;padding:24px;background:linear-gradient(145deg,#0d2041ee,#091a35ee);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}.section-head{display:flex;align-items:center;gap:14px;margin-bottom:18px}.section-icon{width:45px;height:45px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#1b579b,#12315e);font-size:20px}.section h2{margin:0;font-size:20px;letter-spacing:-.02em}.section-sub{color:#7f9abd;font-size:11px;text-transform:uppercase;letter-spacing:.13em}.rule{padding:15px 0;border-top:1px solid var(--line)}.rule:first-of-type{border-top:0}.rule-top{display:flex;gap:12px;align-items:flex-start}.rule-id{flex:0 0 auto;color:#65baff;font-size:12px;font-weight:850;letter-spacing:.08em;padding-top:2px}.rule p{margin:0;color:#d4e2f5}.punish{display:inline-flex;margin:9px 0 0 38px;padding:4px 10px;border-radius:8px;background:#173c67;color:#9bd0ff;font-size:11px;font-weight:750}.sublist{margin:9px 0 0 38px;padding-left:18px;color:#b6c9e2}.sublist li{padding:2px 0}.empty{display:none;padding:34px;text-align:center;color:var(--muted);background:#0b1c3a;border:1px dashed #477fbd66;border-radius:18px}.footer{text-align:center;color:#7892b5;border-top:1px solid var(--line);padding:24px 0 36px;font-size:12px}
+@media(max-width:760px){header{position:relative}.layout{grid-template-columns:1fr}.side{position:static;display:flex;overflow:auto;gap:5px;padding:8px}.side-title{display:none}.nav{flex:0 0 auto;width:auto;padding:8px 10px}.nav-label{white-space:nowrap}.num{width:25px;height:25px}.hero{padding:48px 0 24px}.section{padding:19px}.stats{gap:8px}.stat{padding:12px 8px}.stat b{font-size:19px}.stat span{font-size:9px}.tools{align-items:stretch}.count{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><a class="brand" href="#"><span class="logo">W</span><span>WELLCOM<small>ЧАТ УСЛУГ · ПРАВИЛА</small></span></a><span class="status">● Официальные правила</span></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow">WELCOME TO WELLCOM</div>
+<h1><span class="grad">ПРАВИЛА</span><br>ЧАТА</h1>
+<p class="lead">Единые правила общения и публикаций. Ознакомьтесь с ними, чтобы общение в WELLCOM оставалось комфортным и безопасным.</p>
+<div class="notice"><strong>Важно:</strong> оставаясь в чате, вы подтверждаете согласие с правилами. Незнание правил не освобождает от ответственности за их нарушение.</div>
+<div class="stats"><div class="stat"><b>05</b><span>разделов</span></div><div class="stat"><b>48 ч</b><span>срок апелляции</span></div><div class="stat"><b>24/7</b><span>действие правил</span></div></div>
+</section>
+<div class="tools"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Поиск по правилам и ключевым словам…" autocomplete="off"></label><div class="count" id="count">Все правила</div></div>
+<div class="layout">
+<aside class="side"><div class="side-title">НАВИГАЦИЯ</div>
+<button class="nav active" data-target="s1"><span class="num">01</span><span class="nav-label">Основные правила</span></button>
+<button class="nav" data-target="s2"><span class="num">02</span><span class="nav-label">Нарушения и бан</span></button>
+<button class="nav" data-target="s3"><span class="num">03</span><span class="nav-label">Временные ограничения</span></button>
+<button class="nav" data-target="s4"><span class="num">04</span><span class="nav-label">Публикации и услуги</span></button>
+<button class="nav" data-target="s5"><span class="num">05</span><span class="nav-label">Дополнительно</span></button>
+</aside>
+<div class="content" id="content">
+<section class="section" id="s1"><div class="section-head"><div class="section-icon">📌</div><div><div class="section-sub">Раздел 01</div><h2>Основные правила</h2></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">1.1</span><p>Любой участник WELLCOM автоматически соглашается с данным сводом правил и обязуется их соблюдать.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">1.2</span><p>Апелляцию на выданное наказание необходимо подать в течение 48 часов. По истечении этого срока администрация вправе отказать в рассмотрении обращения.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">1.3</span><p>Администрация не обязана возмещать потери, возникшие в результате сделок между участниками, кроме случаев, отдельно подтверждённых администрацией.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">1.4</span><p>Администрация вправе применить меры за действия, не перечисленные в правилах, если они причиняют вред участникам или проекту.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">1.5</span><p>Срок и строгость наказания могут корректироваться с учётом обстоятельств, тяжести и повторяемости нарушения.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">1.6</span><p>Вопросы и претензии по правилам или действиям модерации направляйте администрации в личные сообщения.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">1.7</span><p>Участник сделки отвечает за действия привлечённых им третьих лиц и их соблюдение правил проекта.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">1.8</span><p>Платные статусы и привилегии не освобождают от соблюдения правил и не гарантируют отсутствие ограничений.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">1.9</span><p>Незнание правил не освобождает от ответственности.</p></div></div></section>
+
+<section class="section" id="s2"><div class="section-head"><div class="section-icon">⚖️</div><div><div class="section-sub">Раздел 02</div><h2>Нарушения и бессрочная блокировка</h2></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">2.1</span><p>Мошенничество, обман участников, подделка подтверждений или намеренное введение администрации в заблуждение.</p></div><span class="punish">Наказание · Бан</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">2.2</span><p>Реклама сторонних проектов, чатов и каналов, а также переманивание участников без согласования с администрацией.</p></div><span class="punish">Наказание · Бан</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">2.3</span><p>Публикация услуг и общение в чате допускаются только на русском языке.</p></div><span class="punish">Наказание · Бан</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">2.4</span><p>Публичные оскорбления проекта, намеренное распространение заведомо ложной информации о нём.</p></div><span class="punish">Наказание · Бан</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">2.5</span><p>Оскорбления, угрозы, давление и провокации в адрес администрации или модераторов.</p></div><span class="punish">Наказание · Бан</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">2.6</span><p>Сознательный отказ от установленной процедуры безопасной сделки или попытка обойти её с целью обмана.</p></div><span class="punish">Наказание · Бан</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">2.7</span><p>Использование уязвимостей платформы или проекта для причинения вреда, получения чужих данных либо неправомерной выгоды.</p></div><span class="punish">Наказание · Бан</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">2.8</span><p>Публикация запрещённых материалов, угроз, чужих персональных данных или контента, нарушающего закон и безопасность участников.</p></div><span class="punish">Наказание · Бан</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">2.9</span><p>Выдача себя за другого участника, копирование чужого профиля или создание дополнительных аккаунтов для обхода ограничений.</p></div><span class="punish">Наказание · Бан</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">2.10</span><p>Фальшивые отзывы, намеренное введение пользователей в заблуждение отзывами или многократное дублирование одного отзыва.</p></div><span class="punish">Наказание · Бан</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">2.11</span><p>Предложение незаконных услуг, вредоносных программ, инструментов для неправомерного доступа или распространения чужих данных.</p></div><span class="punish">Наказание · Бан</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">2.12</span><p>Участие в проектах, уличённых в мошенничестве, при наличии подтверждённой связи с их незаконной деятельностью.</p></div><span class="punish">Наказание · Бан</span></div></section>
+
+<section class="section" id="s3"><div class="section-head"><div class="section-icon">⏳</div><div><div class="section-sub">Раздел 03</div><h2>Временные ограничения</h2></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.1</span><p>Запрещены разжигание ненависти, дискриминация, экстремистские высказывания и провоцирование конфликтов.</p></div><span class="punish">Мут · 10 часов</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.2</span><p>Запрещены автоматическая и отложенная публикация сообщений с использованием сторонних инструментов, если это нарушает порядок чата.</p></div><span class="punish">Мут · до прекращения нарушения</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.3</span><p>Три и более временных ограничений могут считаться систематическими нарушениями.</p></div><span class="punish">Наказание · Вечный мут</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.4</span><p>Запрещены оскорбления и унижение родственников участников, в том числе в завуалированной форме.</p></div><span class="punish">Мут · 8 часов</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.5</span><p>Запрещено организовывать азартные игры и денежные розыгрыши без разрешения администрации.</p></div><span class="punish">Мут · 3 часа</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.6</span><p>Минимальный интервал между рекламными сообщениями одного участника — 10 минут.</p></div><span class="punish">Мут · 12 часов</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.7</span><p>Рекламное сообщение должно быть кратким и удобным для чтения с телефона; не допускается чрезмерное форматирование.</p></div><span class="punish">Мут · 24 часа</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.8</span><p>Упоминание сторонних сервисов, проектов и посредников допускается только с разрешения администрации.</p></div><span class="punish">Мут · 5 часов</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.9</span><p>Публикация услуг, связанных с незаконными финансовыми операциями, чужими аккаунтами и данными, вредоносным ПО или неправомерным доступом, запрещена. Для остальных категорий услуг могут действовать отдельные требования к статусу участника.</p></div><span class="punish">Мера · по решению администрации</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.10</span><p>Запрещены объявления о работе без конкретного описания задач, условий и требований.</p></div><span class="punish">Мут · 5 часов</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.11</span><p>Запрещено предлагать бесплатные услуги в обмен на отзыв.</p></div><span class="punish">Мут · 5 часов</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.12</span><p>Запрещена продажа аккаунтов с чужой репутацией или историей, если это вводит покупателей в заблуждение.</p></div><span class="punish">Мут · 72 часа; повторно — бан</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.13</span><p>Описание услуги должно быть точным и полным: укажите суть предложения, существенные условия, стоимость и способ связи. Не скрывайте важные ограничения.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.14</span><p>Запрещено отправлять одно и то же рекламное сообщение несколько раз подряд.</p></div><span class="punish">Мут · 1 час</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.15</span><p>Временные ограничения на отдельные категории предложений могут вводиться администрацией и публикуются в официальных объявлениях.</p></div><span class="punish">Мут · по объявлению</span></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">3.16</span><p>Запрещено маскировать запрещённые предложения, намеренно искажать формулировки или использовать кодовые слова для обхода модерации.</p></div><span class="punish">Мера · по решению администрации</span></div></section>
+
+<section class="section" id="s4"><div class="section-head"><div class="section-icon">📝</div><div><div class="section-sub">Раздел 04</div><h2>Публикации и услуги</h2></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">4.1</span><p>Публикуйте предложения только в подходящем разделе и соблюдайте установленный интервал между сообщениями.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">4.2</span><p>Реклама каналов, чатов, ботов, реферальных ссылок и сторонних проектов возможна только после согласования с администрацией.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">4.3</span><p>Не допускаются заведомо ложные обещания, скрытые условия, поддельные доказательства и гарантии результата, который вы не можете обеспечить.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">4.4</span><p>Не публикуйте личные данные, документы, переписки или материалы других людей без их согласия.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">4.5</span><p>Администрация может запросить подтверждение полномочий или правомерности предложения и временно скрыть публикацию до проверки.</p></div></div></section>
+
+<section class="section" id="s5"><div class="section-head"><div class="section-icon">🛡️</div><div><div class="section-sub">Раздел 05</div><h2>Дополнительно</h2></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">5.1</span><p>Правила могут обновляться и дополняться администрацией без отдельного уведомления каждого участника.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">5.2</span><p>При спорной ситуации сохраняйте подтверждения и обращайтесь к администрации. Не публикуйте чужие личные данные в общем чате.</p></div></div>
+<div class="rule"><div class="rule-top"><span class="rule-id">5.3</span><p>Администрация рассматривает нарушения индивидуально и вправе удалить публикацию, выдать предупреждение, ограничить доступ или заблокировать участника.</p></div></div>
+</section>
+<div class="empty" id="empty">Ничего не найдено. Попробуйте изменить поисковый запрос.</div>
+</div></div>
+</main>
+<footer class="footer"><div class="wrap">WELLCOM · Чат услуг<br>Соблюдайте правила — уважайте участников.</div></footer>
+<script>
+const input=document.getElementById('search'), sections=[...document.querySelectorAll('.section')], rules=[...document.querySelectorAll('.rule')], count=document.getElementById('count'), empty=document.getElementById('empty');
+input.addEventListener('input',()=>{const q=input.value.trim().toLocaleLowerCase('ru');let visible=0;sections.forEach(s=>{let n=0;s.querySelectorAll('.rule').forEach(r=>{const ok=!q||r.innerText.toLocaleLowerCase('ru').includes(q);r.style.display=ok?'':'none';if(ok){n++;visible++}});s.style.display=n?'':'none'});empty.style.display=visible?'none':'block';count.textContent=q?`Найдено правил: ${visible}`:'Все правила'});
+document.querySelectorAll('.nav').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.nav').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.target).scrollIntoView({behavior:'smooth',block:'start'})}));
+const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('active',b.dataset.target===e.target.id))}}),{rootMargin:'-20% 0px -65% 0px'});sections.forEach(s=>obs.observe(s));
+</script>
+</body></html>
